@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /donateurs.html
-Sitemap: https://hatzalahfr.vercel.app/sitemap.xml
+Sitemap: https://united-hatzalah.fr/sitemap.xml
